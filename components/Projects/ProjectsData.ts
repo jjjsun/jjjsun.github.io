@@ -5,9 +5,13 @@ export const PROJECTS: IProject[] = [
     name: "WhereYouAd",
     period: "2025.11 - 2026.09",
     org: "2026 졸업프로젝트",
-    summary: "온라인 광고 성과 모니터링/분석 B2B 웹 플랫폼",
-    metric:
-      "상명창업아이디어 경진대회 대상, 모두의 창업 1기 1라운드 진출, 캡스톤디자인 졸업작품 우수상",
+    summary: "온라인 광고 성과 모니터링/AI 분석 B2B 웹 플랫폼",
+    metric: [
+      "광고 성과 타임라인부터 AI 요약 연동까지 구현",
+      "상명창업아이디어 경진대회 대상",
+      "모두의 창업 1기 1라운드 진출",
+      "캡스톤디자인 졸업작품 우수상",
+    ],
     role: "Team Leader, Frontend Developer",
     team: "FE 3명, BE 3명",
     contributions: [
@@ -31,7 +35,12 @@ export const PROJECTS: IProject[] = [
       "마케터가 온라인의 여러 채널에 흩어진 광고 성과를 대시보드에서 모니터링하고 분석할 수 있는 B2B 웹 플랫폼입니다.",
     links: [
       { label: "GitHub", href: "https://github.com/jjjsun/WhereYouAd-Frontend", icon: "github" },
-      { label: "LIVE DEMO", href: "https://www.whereyouad.com/", icon: "demo" },
+      {
+        label: "LIVE DEMO",
+        href: "https://www.whereyouad.com/",
+        icon: "demo",
+        disabledReason: "현재 서버를 운영하지 않습니다.",
+      },
     ],
     troubleshootings: [
       {
@@ -71,7 +80,7 @@ export const PROJECTS: IProject[] = [
     period: "2026.01 - 2026.02",
     org: "UMC IT 연합동아리",
     summary: "지도 기반 레스토랑 자리 예약 웹 서비스",
-    metric: "검색부터 결제까지 이어지는 예약 서비스 구현",
+    metric: ["검색부터 결제까지 이어지는 예약 서비스 구현"],
     role: "Frontend Leader",
     team: "PM 1명, BE 5명, FE 3명",
     contributions: [
@@ -120,7 +129,7 @@ export const PROJECTS: IProject[] = [
     period: "2026.10 - 2026.11",
     org: "개인 프로젝트",
     summary: "지금 보고 계신 이 사이트입니다",
-    metric: "모바일부터 데스크톱까지 대응하는 포트폴리오",
+    metric: ["모바일부터 데스크톱까지 대응하는 포트폴리오"],
     role: "기획, 디자인, 개발 전체",
     team: "1인 (개인 프로젝트)",
     contributions: [

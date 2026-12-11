@@ -29,7 +29,13 @@ export default function ProjectCard({ project, index, total }: TProjectCardProps
         <p className={styles.summary}>{summary}</p>
         <div className={styles.metricBox}>
           <p className={styles.metricLabel}>핵심 성과</p>
-          <p className={styles.metric}>{metric}</p>
+          <ul className={styles.metricList}>
+            {metric.map((item) => (
+              <li key={item} className={styles.metric}>
+                {item}
+              </li>
+            ))}
+          </ul>
         </div>
         <dl className={styles.info}>
           <div className={styles.infoRow}>
