@@ -31,7 +31,12 @@ export const PROJECTS: IProject[] = [
       "마케터가 온라인의 여러 채널에 흩어진 광고 성과를 대시보드에서 모니터링하고 분석할 수 있는 B2B 웹 플랫폼입니다.",
     links: [
       { label: "GitHub", href: "https://github.com/jjjsun/WhereYouAd-Frontend", icon: "github" },
-      { label: "LIVE DEMO", href: "https://www.whereyouad.com/", icon: "demo" },
+      {
+        label: "LIVE DEMO",
+        href: "https://www.whereyouad.com/",
+        icon: "demo",
+        disabledReason: "현재 서버를 운영하지 않습니다.",
+      },
     ],
     troubleshootings: [
       {
