@@ -58,26 +58,43 @@ export const summary = style({
 
 export const metricBox = style({
   display: "flex",
-  flexDirection: "column",
-  gap: vars.space[8],
+  alignItems: "baseline",
+  gap: vars.space[24],
   padding: `${vars.space[20]} 0`,
   borderTop: `1px solid ${vars.color.border.base}`,
   borderBottom: `1px solid ${vars.color.border.base}`,
 });
 
 export const metricLabel = style({
+  flex: "none",
+  width: "72px",
   fontSize: vars.font.size.xs,
   color: vars.color.text.muted,
 });
 
+export const metricList = style({
+  display: "flex",
+  flexDirection: "column",
+  gap: vars.space[8],
+  margin: 0,
+  padding: 0,
+  listStyle: "none",
+});
+
 export const metric = style({
-  fontSize: vars.font.size.lead,
+  fontSize: vars.font.size.xl,
   fontWeight: vars.font.weight.medium,
   lineHeight: vars.font.lineHeight.snug,
   letterSpacing: vars.font.letterSpacing.tight,
   color: vars.color.brand.primary,
   textWrap: "balance",
   wordBreak: "keep-all",
+  selectors: {
+    "&:not(:first-child)": {
+      fontSize: vars.font.size.md,
+      color: vars.color.text.body,
+    },
+  },
 });
 
 export const info = style({

@@ -25,7 +25,7 @@ export interface IProject {
   period: string;
   org: string;
   summary: string;
-  metric: string;
+  metric: string[];
   role: string;
   team: string;
   contributions: string[];
