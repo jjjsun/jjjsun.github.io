@@ -1,11 +1,14 @@
 import "@/styles/global.css";
 
+import { GoogleAnalytics } from "@next/third-parties/google";
 import { Metadata } from "next";
 
 import Background from "@/components/Background/Background";
 import Header from "@/components/Header/Header";
 
 import { inter, pretendard } from "./fonts";
+
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 
 export const metadata: Metadata = {
   title: "박재선 | 프론트엔드 개발자 ",
@@ -20,6 +23,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         {children}
       </body>
+      {GA_ID && <GoogleAnalytics gaId={GA_ID} />}
     </html>
   );
 }
